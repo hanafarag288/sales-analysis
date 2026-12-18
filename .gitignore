@@ -1,0 +1,4 @@
+.env
+pycache/
+.DS_Store
+.vscode/
